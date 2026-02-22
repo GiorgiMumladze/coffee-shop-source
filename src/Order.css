@@ -1,0 +1,157 @@
+.order-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.order-page-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 10px;
+  padding: 40px;
+}
+
+.order-header-title {
+  font-size: 32px;
+  color: white;
+  font-weight: 600;
+}
+
+.order-logo-image {
+  width: 300px;
+  cursor: pointer;
+}
+
+.order-logo-image:hover {
+  opacity: 0.8;
+}
+
+.header-logo {
+  display: flex;
+  flex-direction: row;
+  column-gap: 20px;
+  align-items: center;
+}
+
+.orders-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  row-gap: 20px;
+}
+
+
+
+
+.order-page {
+  background: linear-gradient(135deg, #111 0%, #1c1c1c 100%);
+  padding: 60px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 20px;
+}
+
+.no-orders {
+  font-size: 22px;
+  opacity: 0.7;
+  margin-top: 40px;
+}
+
+.orders-container {
+  width: 100%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.order-item {
+  background: #1f1f1f;
+  border-radius: 14px;
+  padding: 20px 25px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  gap: 40px;
+  flex-direction: row;
+}
+
+.order-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+}
+
+.order-item-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.order-item-name {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.order-item-quantity,
+.order-item-price {
+  font-size: 15px;
+  opacity: 0.8;
+}
+
+.customer-info {
+  background: #ffffff;
+  color: #111;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.customer-information-header {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.customer-information-name,
+.customer-information-email,
+.customer-information-address {
+  font-size: 15px;
+}
+
+.order-item-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.back-to-main-page-button {
+  position: relative;
+  background-color: #000;
+  color: #fff;
+  padding: 20px 40px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease;
+}
+
+.back-to-main-page-button:hover {
+  background-color: white;
+  color: rgb(34, 34, 34);
+}

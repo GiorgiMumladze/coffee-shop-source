@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Cappuccino",
+    "image": "images/coffee-images/cappuccino.png",
+    "price": 5.20,
+    "rating": 4.7,
+    "votes": 65,
+    "soldOut": false,
+    "star": "images/Star_fill.svg",
+    "popular": true
+  },
+  {
+    "id": 2,
+    "name": "House Coffee",
+    "image": "images/coffee-images/house-coffee.png",
+    "price": 3.50,
+    "rating": 4.85,
+    "votes": 14,
+    "soldOut": false,
+    "star": "images/Star_fill.svg",
+    "popular": true
+  },
+  {
+    "id": 3,
+    "name": "Espresso",
+    "image": "images/coffee-images/espresso.png",
+    "price": 2.50,
+    "rating": 4.9,
+    "votes": 55,
+    "soldOut": false,
+    "star": "images/Star_fill.svg",
+    "popular": false
+  },
+  {
+    "id": 4,
+    "name": "Coffee Latte",
+    "image": "images/coffee-images/coffee-latte.png",
+    "price": 4.50,
+    "rating": 5.0,
+    "votes": 23,
+    "soldOut": false,
+    "star": "images/Star_fill.svg",
+    "popular": false
+  },
+  {
+    "id": 5,
+    "name": "Chocolate Coffee",
+    "image": "images/coffee-images/chocolate-coffee.png",
+    "price": 4.00,
+    "rating": 4.65,
+    "votes": 122,
+    "soldOut": true,
+    "star": "images/Star_fill.svg",
+    "popular": false
+  },
+  {
+    "id": 6,
+    "name": "Valentine's Special",
+    "image": "images/coffee-images/valentine-special.png",
+    "price": 5.50,
+    "rating": null,
+    "votes": 0,
+    "soldOut": false,
+    "star": "images/Star.svg",
+    "popular": false
+  }
+]
